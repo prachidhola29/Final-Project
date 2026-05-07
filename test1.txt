@@ -1,0 +1,5 @@
+; test1.txt - prints 2
+movi r1, #1
+incr r1
+printr r1
+exit

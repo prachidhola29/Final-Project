@@ -1,0 +1,20 @@
+; test_heap.txt - Module 5 heap allocation test
+; Allocate, write, read, free, allocate again
+
+movi r1, #100        ; size = 100 bytes
+alloc r1, r2         ; r2 = address (or 0 if failed)
+printr r2            ; print the allocated address
+
+movi r3, #555        ; value to store
+movrm r2, r3         ; [r2] = 555
+
+movmr r4, r2         ; r4 = [r2]
+printr r4            ; should print 555
+
+freememory r2        ; free the chunk
+
+movi r1, #50
+alloc r1, r5         ; allocate again
+printr r5            ; should reuse the freed gap (same address)
+
+exit

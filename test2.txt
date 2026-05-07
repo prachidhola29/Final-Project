@@ -1,0 +1,7 @@
+; idle.txt - the idle process
+; spec: just sits in a tight loop printing the value 20
+; spec: never exits
+
+movi r1, #20      ; put 20 in r1            (offset 0)
+printr r1         ; print 20                (offset 12)
+jmpi #-12         ; jump back 1 instruction (offset 24)

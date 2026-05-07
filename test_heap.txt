@@ -1,0 +1,20 @@
+; test_heap.txt - Module 5 heap allocation test
+; Allocate, write, read, free, allocate again
+
+movi r1, #100
+alloc r1, r2
+printr r2
+
+movi r3, #555
+movrm r2, r3
+
+movmr r4, r2
+printr r4
+
+freememory r2
+
+movi r1, #50
+alloc r1, r5
+printr r5
+
+exit
